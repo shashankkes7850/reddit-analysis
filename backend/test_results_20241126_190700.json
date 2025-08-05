@@ -1,0 +1,11 @@
+{
+  "timestamp": "2024-11-26T19:07:00.466081",
+  "duration": 76.42544388771057,
+  "results": {
+    "passed": 3,
+    "failed": 1,
+    "errors": 2,
+    "skipped": 0
+  },
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+}
